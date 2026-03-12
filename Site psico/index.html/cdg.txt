@@ -1,0 +1,122 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dra. Ana Silva | Psicóloga</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">Dra. Ana Silva</div>
+
+<ul class="menu">
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#servicos">Serviços</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+
+</nav>
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Saúde mental também é prioridade</h1>
+
+<p>
+Psicóloga especializada em ansiedade, estresse e desenvolvimento emocional.
+Atendimento online e presencial.
+</p>
+
+<a href="https://wa.me/5511999999999" class="btn">
+Agendar consulta
+</a>
+
+</div>
+
+</section>
+
+
+<section id="sobre" class="sobre">
+
+<div class="sobre-text">
+
+<h2>Sobre mim</h2>
+
+<p>
+Sou psicóloga clínica com foco em ajudar pessoas a desenvolver
+equilíbrio emocional e autoconhecimento através de acompanhamento
+profissional seguro e acolhedor.
+</p>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df">
+
+</section>
+
+
+<section id="servicos" class="servicos">
+
+<h2>Serviços</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Terapia Individual</h3>
+<p>Atendimento psicológico focado no autoconhecimento.</p>
+</div>
+
+<div class="card">
+<h3>Ansiedade</h3>
+<p>Acompanhamento para controle da ansiedade.</p>
+</div>
+
+<div class="card">
+<h3>Orientação emocional</h3>
+<p>Espaço de escuta e desenvolvimento emocional.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contato" class="contato">
+
+<h2>Contato</h2>
+
+<p>WhatsApp: (11) 99999-9999</p>
+
+<a href="https://wa.me/5511999999999" class="btn">
+Falar no WhatsApp
+</a>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Dra. Ana Silva</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
+
